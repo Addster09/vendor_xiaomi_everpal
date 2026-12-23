@@ -22487,6 +22487,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libmtkrillog",
+                "libmtkproperty",
                 "libc++",
                 "libc",
                 "libm",
