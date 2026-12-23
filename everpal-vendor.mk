@@ -443,7 +443,6 @@ PRODUCT_PACKAGES += \
     libnvram \
     libnvram_sec \
     libmtk_drvb \
-    libfgauge_gm30 \
     libvcodec_oal \
     libvcodec_utility \
     libvcodecdrv \
@@ -1079,6 +1078,7 @@ PRODUCT_PACKAGES += \
     libfeature_lmv \
     libfeature_rss \
     libfeatureiodrv_mem \
+    libfgauge_gm30 \
     libforkexecwrap \
     libformatter \
     libgamehdr \
@@ -1356,7 +1356,6 @@ PRODUCT_PACKAGES += \
     bp_kmsetkey_ca \
     ccci_mdinit \
     ccci_rpcd \
-    fuelgauged \
     fuelgauged_nvram \
     gsm0710muxd \
     android.hardware.bluetooth@1.1-service-mediatek \
