@@ -433,15 +433,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libaedv \
     libbwc \
-    libfile_op \
     libion_mtk \
     libion_ulit \
     libladder \
-    libmtkcutils \
-    libmtkproperty \
-    libmtkrillog \
-    libnvram \
-    libnvram_sec \
     libmtk_drvb \
     libvcodec_oal \
     libvcodec_utility \
@@ -1079,6 +1073,7 @@ PRODUCT_PACKAGES += \
     libfeature_rss \
     libfeatureiodrv_mem \
     libfgauge_gm30 \
+    libfile_op \
     libforkexecwrap \
     libformatter \
     libgamehdr \
@@ -1193,12 +1188,15 @@ PRODUCT_PACKAGES += \
     libmtkcam_vsync_util \
     libmtkconfig \
     libmtkconfigutils \
+    libmtkcutils \
     libmtkhardware_legacy \
     libmtkisp_metadata \
     libmtklimiter_vendor \
     libmtkmipc-ril \
     libmtknetcap \
     libmtknetutils \
+    libmtkproperty \
+    libmtkrillog \
     libmtkrilutils \
     libmtkshifter_vendor \
     libmtksysutils \
@@ -1210,6 +1208,8 @@ PRODUCT_PACKAGES += \
     libneuropilot_hal_utils \
     libnir_neon_driver_ndk.mtk.vndk \
     libnotifyaudiohal \
+    libnvram \
+    libnvram_sec \
     libnxp_extamp_intf \
     liboemcrypto \
     libpq_cust_base \
